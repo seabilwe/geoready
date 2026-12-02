@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below and keep the licence notice."
+type: software
+title: "GeoReady: solar investment readiness model, Northern Cape"
+abstract: "Reproducible model of where utility-scale solar PV can connect in the Northern Cape, South Africa: eligible land, capacity, LCOE, NTCSA GCCA 2025 grid headroom and readiness by zone."
+authors:
+  - family-names: Tilodi
+    given-names: "Seabilwe P. L."
+version: "0.1.0"
+date-released: "2026-11-26"
+license: MIT
+repository-code: "https://github.com/seabilwe/geoready"
+url: "https://seabilwe.github.io/model-geoready.html"
+keywords: [solar, renewable energy, GIS, South Africa, grid capacity, site suitability]

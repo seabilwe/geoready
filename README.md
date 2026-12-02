@@ -91,6 +91,14 @@ Cost sources: IRENA (2025) *Renewable Power Generation Costs in 2024*; Eskom 240
 discount rate; REIPPPP BW7 results (DEE/IPP Office). Land use: Bolinger & Bolinger (2022),
 *IEEE Journal of Photovoltaics*, doi:10.1109/JPHOTOV.2021.3136805.
 
+## How to cite
+
+If you use this work in a report, paper, presentation or another tool, please cite it:
+
+> Tilodi, S.P.L. (2026). *GeoReady: solar investment readiness model, Northern Cape* (Version 0.1.0) [Computer software]. https://github.com/seabilwe/geoready
+
+GitHub's **Cite this repository** button (from `CITATION.cff`) gives the same citation in APA and BibTeX. Keep the licence and copyright notice in any copy or adaptation. Maps and figures on [seabilwe.github.io](https://seabilwe.github.io) follow the [site's usage terms](https://seabilwe.github.io/license.html).
+
 ## Licence
 
 Code MIT. Data keep their own licences.
